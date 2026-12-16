@@ -1,5 +1,5 @@
 # iica_plataforma
-Este es el repositorio de la plataforma de herramientas digitales para fortalecer la gestión interna, la comunicación, el trabajo colaborativo y la resolución oportuna de conflictos, de la oficina del IICA en CR.
+Este es el repositorio de la plataforma de herramientas digitales para fortalecer la gestión interna, la comunicación, el trabajo colaborativo y la resolución oportuna de conflictos, de la oficina del IICA en CR. Es un proyecto en desarrollo.
 
 ## Requisitos previos
 
