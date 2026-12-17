@@ -197,8 +197,14 @@ $COMPOSE up -d \
     gunicorn_vm \
     daphne_vm \
     celery_vm \
-    celery_beat_vm \
-    nginx_vm
+    celery_beat_vm
+
+
+echo ""
+echo ">>> Reiniciando Nginx..."
+
+
+$COMPOSE restart nginx_vm
 
 
 # =========================================================
